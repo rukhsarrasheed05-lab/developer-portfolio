@@ -144,4 +144,21 @@ export const projects = [
       image: "Traffic.png",
     source_code_link: "https://github.com/rukhsarrasheed05-lab/Traffic-Monitoring-Application",
   },
+  
+  {
+  name: "Cell Inventory & Sales Management System",
+  description:
+    "A full-stack inventory and sales management application built with Node.js, Express.js, and PostgreSQL. The system helps manage products, customers, suppliers, sales, purchases, and inventory records through a centralized dashboard, with database-backed storage and authentication.",
+  tags: [
+    { name: "Node.js", color: "text-green-300" },
+    { name: "Express.js", color: "text-teal-300" },
+    { name: "PostgreSQL", color: "text-blue-300" },
+    { name: "JavaScript", color: "text-yellow-300" },
+    { name: "REST API", color: "text-violet-300" },
+  ],
+  gradient: "from-[#24364a] to-[#101827]",
+  image: "CellInventory.png",
+  source_code_link:
+    "https://github.com/rukhsarrasheed05-lab/Cell-inventory-System",
+},
 ];
